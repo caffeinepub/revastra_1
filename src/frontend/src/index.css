@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Revastra India brand palette */
+    --background: 0.97 0.02 80; /* warm cream */
+    --foreground: 0.28 0.06 50; /* rich dark brown */
+    --card: 1 0 0;
+    --card-foreground: 0.28 0.06 50;
+    --popover: 1 0 0;
+    --popover-foreground: 0.28 0.06 50;
+
+    /* Primary = deep saffron/turmeric */
+    --primary: 0.68 0.18 55;
+    --primary-foreground: 0.28 0.06 50;
+
+    /* Secondary = marigold yellow */
+    --secondary: 0.8 0.16 80;
+    --secondary-foreground: 0.28 0.06 50;
+
+    /* Muted = warm cream */
+    --muted: 0.92 0.03 80;
+    --muted-foreground: 0.5 0.04 70;
+
+    /* Accent = earth teal-green */
+    --accent: 0.4 0.09 160;
+    --accent-foreground: 1 0 0;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.87 0.03 75;
+    --input: 0.93 0.02 80;
+    --ring: 0.68 0.18 55;
+
+    --chart-1: 0.68 0.18 55;
+    --chart-2: 0.8 0.16 80;
+    --chart-3: 0.4 0.09 160;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.97 0.02 80;
+    --sidebar-foreground: 0.28 0.06 50;
+    --sidebar-primary: 0.68 0.18 55;
+    --sidebar-primary-foreground: 0.28 0.06 50;
+    --sidebar-accent: 0.4 0.09 160;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.87 0.03 75;
+    --sidebar-ring: 0.68 0.18 55;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Noto Serif", Georgia, serif;
+  }
+}
